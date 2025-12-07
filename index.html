@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <h1>My favorite movies to watch</h1>
+        <script src="script.js"></script>
+        <div class="container">
+        </div>
+    </header>
+    <main>
+
+        <div class="container">
+            <div class="row">
+                <div class="column">
+                    <li id="moviesList">
+                        <input type="checkbox" id="matrixId" name="matrix" value="matrix">
+                        <label for="martingId"> The Matrix, 1999</label><br>
+                        <input type="checkbox" id="indianajonesId" name="indianajones" value="indianajones">
+                        <label for="indianajonesId"> Indiana Jones, 1998</label><br>
+                        <input type="checkbox" id="casinoroyaleId" name="casinoroyale" value="casinoroyale">
+                        <label for="casinoroyaleId"> Casino Royale 2006</label><br><br>
+                    </li>
+                    <input type="submit" value="Delete">
+                </div>
+                <div class="column">
+                    <div class="container">
+                        <h3>Add Movie</h3>
+                        <label for="title">Title:</label><br>
+                        <input type="text" id="title" name="title"><br>
+                        <label for="year">Year:</label><br>
+                        <input type="text" id="year" name="year"><br>
+                        <label for="actors">Actors:</label><br>
+                        <input type="text" id="actors" name="actors"><br>
+                        <button onclick="addMovie()"><i class="fa-solid fa-file-circle-plus"></i> Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+    <footer>
+        <div class="container">
+            <br>
+            <label for="rights"> My Movie Database All Rights Reserved</label><br>
+        </div>
+    </footer>
+</body>
+
+</html>
